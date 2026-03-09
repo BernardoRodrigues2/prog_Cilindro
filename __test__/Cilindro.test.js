@@ -8,7 +8,7 @@ describe('Teste Unitario da classe Cilindro', ()=>{
         const cilindro = new Cilindro(raio,altura)
         const area = cilindro.calcularArea()
 
-        expect(area).toBeCloseTo(cilindro.calcularArea(), 3)
+        expect(area).toBeCloseTo(314.16, 2)
     })
 
     test('Teste de calculo do volume do Cilindro', ()=>{
@@ -18,6 +18,6 @@ describe('Teste Unitario da classe Cilindro', ()=>{
         const cilindro = new Cilindro(raio,altura)
         const volume = cilindro.calcularVolume()
 
-        expect(volume).toBeCloseTo(cilindro.calcularVolume(), 3)
+        expect(volume).toBeCloseTo(392.70, 2)
     })
 })
