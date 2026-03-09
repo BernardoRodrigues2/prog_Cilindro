@@ -1,0 +1,17 @@
+{
+  "name": "triangulo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "jest": "^30.2.0",
+    "readline-sync": "^1.4.10"
+  }
+}
